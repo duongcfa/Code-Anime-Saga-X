@@ -61,5 +61,27 @@
 				"PetEgg": 15
 			}
 		}
-	}
+	},
+	 "MerryChristmas2026": {
+		"TimeRelease": {
+			"year": 2026,
+			"day": 27,
+			"month": 12
+		},
+		"TimeExpired": {
+			"year": 2027,
+			"day": 1,
+			"month": 1
+		},
+		"Rewards": {
+			"NumberValue": {
+				"Gems": 1500,
+				"Gold": 8000,
+        		"SnowCoins": 5500
+			},
+			"Items": {
+				"Mythic Gift": 1
+			}
+		}
+	},
 }
